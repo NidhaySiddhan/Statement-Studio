@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.venv/
+data/
+*.sqlite*
+__pycache__/
+*.pyc
+.env
+.DS_Store
+tests/.ui-app.cjs
